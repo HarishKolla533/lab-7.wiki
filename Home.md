@@ -35,10 +35,6 @@ This is an application developed using Ionic framework which has Registration an
 
 **Mobile**
 
-**Login page:**
-
-![](https://github.com/HarishKolla533/lab-7/blob/master/Documentation/wireframes/Login%20wireframe.PNG)
-
 **Registration page:**
 
 ![](https://github.com/HarishKolla533/lab-7/blob/master/Documentation/wireframes/Registration%20wireframe.PNG)
