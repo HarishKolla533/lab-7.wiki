@@ -114,6 +114,21 @@ This page scans the product and displays its particular product id. To scan the 
 
 ![](https://github.com/HarishKolla533/lab-7/blob/master/Documentation/screenshots/scanner%20output.PNG)
 
+**Karma and Jasmine Test Cases:**
+
+**TestCase 1:**
+
+![](https://github.com/HarishKolla533/lab-7/blob/master/Documentation/screenshots/testcase1.PNG)
+
+
+**TestCase 2:**
+
+![](https://github.com/HarishKolla533/lab-7/blob/master/Documentation/screenshots/testcase2.PNG)
+
+**TestCase 3:**
+
+
+![](https://github.com/HarishKolla533/lab-7/blob/master/Documentation/screenshots/testcase3.PNG)
 
 
 
