@@ -35,6 +35,10 @@ This is an application developed using Ionic framework which has Registration an
 
 **Mobile**
 
+**Login Page:**
+
+![](https://github.com/HarishKolla533/lab-7/blob/master/Documentation/wireframes/Login%20wireframe.PNG)
+
 **Registration page:**
 
 ![](https://github.com/HarishKolla533/lab-7/blob/master/Documentation/wireframes/Registration%20wireframe.PNG)
@@ -85,10 +89,6 @@ This page scans the product and displays its particular product id. To scan the 
 ![](https://github.com/HarishKolla533/lab-7/blob/master/Documentation/screenshots/Scanner.PNG)
 
 **Mobile**
-
-**Login page:**
-
-![](https://github.com/HarishKolla533/lab-7/blob/master/Documentation/screenshots/Login%20mobile.PNG)
 
 **Registration page:**
 
