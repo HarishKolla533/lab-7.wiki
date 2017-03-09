@@ -99,6 +99,7 @@ This page scans the product and displays its particular product id. To scan the 
 ![](https://github.com/HarishKolla533/lab-7/blob/master/Documentation/screenshots/Registration%20form.PNG)
 
 **Home page:**
+
 ![](https://github.com/HarishKolla533/lab-7/blob/master/Documentation/screenshots/Home%20Page1.PNG)
 
 **Speech Recognition:**
